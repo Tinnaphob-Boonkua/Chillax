@@ -94,3 +94,8 @@
 .leading_3zSH5d::before {
     margin-left: calc(max(var(--window-margin), 4px));
 }
+
+/* Hide the Chillax wordmark pill in the Discord title bar. */
+.leading_3zSH5d::before {
+    display: none !important;
+}
