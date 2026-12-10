@@ -64,7 +64,7 @@
 
 /*window*/ /*light mode*/
 :root.theme-light {
-    --window-margin: 20px; /*must be above 20px*/
+    --window-margin: 10px; /*must be above 20px*/
     --window-colour: rgba(255, 255, 255, 0.6);
     --window-blur: 5px;
     --window-border-radius: 10px;
@@ -74,7 +74,7 @@
 
 /*roots*/ /*both dark and light*/
 :root {
-    --user-name: "King";
+    --user-name: "BupiterJlue";
     --edited-message: " EDITED ✎ ";
     --font-name: Poppins;
     --font-size: 13px;
