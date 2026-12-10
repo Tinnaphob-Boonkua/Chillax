@@ -2927,3 +2927,13 @@ html.theme-light .modeSelected_TNyK-N .name_TNyK-N {
 .colorable_K9Xq13.disconnect_K9Xq13 {
     background-color: transparent !important;
 }
+
+/* Personal fixes: keep server icons clear of the rail edge and hide the theme wordmark. */
+.scroller_5dqHTG > div[aria-label="Servers"] {
+    padding-inline: 6px;
+    box-sizing: border-box;
+}
+
+.wordmarkWindows {
+    display: none !important;
+}
